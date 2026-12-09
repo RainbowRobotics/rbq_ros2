@@ -2,9 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>rbq_msgs</name>
-  <!-- Placeholder. The published version is stamped from src/rcl/version.txt by
-       scripts/sync_ros2.bash; 0.0.0 marks this as never-released-as-is. -->
-  <version>1.20.0</version>
+  <version>1.2612.0</version>
   <description>Message definitions for the RBQ quadruped robot</description>
   <maintainer email="gurban@rainbow-robotics.com">Gurban</maintainer>
   <maintainer email="wonmu.lee@rainbow-robotics.com">Wonmu Lee</maintainer>
@@ -16,7 +14,7 @@
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
-
+  
   <buildtool_depend>rosidl_default_generators</buildtool_depend>
   <exec_depend>rosidl_default_runtime</exec_depend>
 

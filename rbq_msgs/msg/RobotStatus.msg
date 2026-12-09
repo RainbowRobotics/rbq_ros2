@@ -1,9 +1,8 @@
 
 # DOCKING_STATE
-int8 DOCKING_MAX_FAIL_CNT_REACHED = -6           # (ABORT SEQENCE) MAX Docking retry count rechead (10 times)
-int8 DOCKING_MARKER_POS_INVALID_ROTATION  = -5   # (ABORT SEQENCE) Marker rotation angle is more than +-40 degree
-int8 DOCKING_MARKER_POS_INVALID_TOO_FAR   = -4   # (ABORT SEQENCE) Marker is too far more than 5m
-int8 DOCKING_MARKER_POS_INVALID_WRONG_DIR = -3   # (ABORT SEQENCE) Marker is detected on front side of robot
+int8 DOCKING_ABORTED = -5                        # (ABORT SEQENCE) Docking cancelled by user or external command
+int8 DOCKING_MAX_FAIL_CNT_REACHED = -4           # (ABORT SEQENCE) MAX Docking retry count rechead (10 times)
+int8 DOCKING_MARKER_POS_INVALID_TOO_FAR = -3     # (ABORT SEQENCE) Marker is too far more than 5m
 int8 DOCKING_MARKER_NOT_FOUND = -2               # (ABORT SEQENCE) Marker not found
 int8 DOCKING_FAILED           = -1               # docking failed --> Auto retry
 int8 DOCKING_OPERATION_MODE   = 0                # robot is on normal operation
@@ -25,6 +24,10 @@ int8 STATE_WALK                = 3     # Walk Mode - walking Trot gait
 int8 STATE_STAIRS              = 4     # Stairs Mode - Stair-adaptive gait using camera sensor
 int8 STATE_WAVE                = 5     # Wave Mode - walking Walk gait
 int8 STATE_RUN                 = 6     # Run Mode - High-speed gait (if supported)
+int8 STATE_RL_WALK_VISION      = 48    # RL Walk Vision - Reinforcement Learning walking gait with vision-based terrain adaptation
+int8 STATE_RL_WALK             = 49    # RL Walk - Reinforcement Learning walking gait
+
+# Deprecated: internal / experimental RL gaits, not supported. Kept for source compatibility; will be removed in a future release.
 int8 STATE_RL_TROT             = 30    # RL Trot - Reinforcement Learning Trot gait
 int8 STATE_RL_FRONT_WALK       = 31    # RL Front Walk - Reinforcement Learning Front Walk gait
 int8 STATE_RL_LEFT_WALK        = 33    # RL Left Walk - Reinforcement Learning Left Walk gait
@@ -38,6 +41,8 @@ int8 STATE_RL_3LEG_FR          = 40    # RL 3Leg FR - Reinforcement Learning 3-L
 int8 STATE_RL_3LEG_FL          = 41    # RL 3Leg FL - Reinforcement Learning 3-Leg gait (Front Left)
 int8 STATE_RL_TROT_VISION      = 42    # RL Trot Vision - Reinforcement Learning Trot with Vision
 int8 STATE_RL_TROT_RUN         = 45    # RL Trot Run - Reinforcement Learning Trot Run gait
+int8 STATE_RL_TROT_ECO         = 50    # RL Trot Eco - Reinforcement Learning energy-efficient trot gait
+int8 STATE_RL_TROT_VISION_ECO  = 51    # RL Trot Vision Eco - Reinforcement Learning energy-efficient vision trot gait
 int8 STATE_RL_SILENT           = 46    # RL Silent - Reinforcement Learning Silent gait
 int8 STATE_RL_STAIRS           = 47    # RL Stairs - Reinforcement Learning Stair gait
 

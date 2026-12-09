@@ -8,6 +8,10 @@ int8 STATE_WALK                 = 3     # Walk Mode - walking Trot gait
 int8 STATE_STAIRS               = 4     # Stairs Mode - Stair-adaptive gait using camera sensor
 int8 STATE_WAVE                 = 5     # Wave Mode - walking Walk gait
 int8 STATE_RUN                  = 6     # Run Mode - High-speed gait (if supported)
+int8 STATE_RL_WALK_VISION       = 48    # RL Walk Vision - Reinforcement Learning walking gait with vision-based terrain adaptation
+int8 STATE_RL_WALK              = 49    # RL Walk - Reinforcement Learning walking gait
+
+# Deprecated: internal / experimental RL gaits, not supported. Kept for source compatibility; will be removed in a future release.
 int8 STATE_RL_TROT              = 30    # RL Trot - Reinforcement Learning Trot gait
 int8 STATE_RL_FRONT_WALK        = 31    # RL Front Walk - Reinforcement Learning Front Walk gait
 int8 STATE_RL_LEFT_WALK         = 33    # RL Left Walk - Reinforcement Learning Left Walk gait
@@ -21,8 +25,10 @@ int8 STATE_RL_3LEG_FR           = 40    # RL 3Leg FR - Reinforcement Learning 3-
 int8 STATE_RL_3LEG_FL           = 41    # RL 3Leg FL - Reinforcement Learning 3-Leg gait (Front Left)
 int8 STATE_RL_TROT_VISION       = 42    # RL Trot Vision - Reinforcement Learning Trot with Vision
 int8 STATE_RL_TROT_RUN          = 45    # RL Trot Run - Reinforcement Learning Trot Run gait
+int8 STATE_RL_TROT_ECO          = 50    # RL Trot Eco - Reinforcement Learning energy-efficient trot gait
+int8 STATE_RL_TROT_VISION_ECO   = 51    # RL Trot Vision Eco - Reinforcement Learning energy-efficient vision trot gait
 int8 STATE_RL_SILENT            = 46    # RL Silent - Reinforcement Learning Silent gait
-int8 STATE_RL_STAIRS            = 47    # RL Stairs - Reinforcement Learning stair gait
+int8 STATE_RL_STAIRS            = 47    # RL Stairs - (robot side: RL_TROT_VISION_SLOW)
 
 # Message fields
 std_msgs/Header header          # ROS message header with timestamp and frame_id

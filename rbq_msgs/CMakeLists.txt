@@ -35,6 +35,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
     "msg/RobotStatus.msg"
     "msg/JointInfo.msg"
     "msg/LegJointInfo.msg"
+    "msg/ArmJointInfo.msg"
+    "msg/ArmHighLevelCommand.msg"
     "msg/JointRef.msg"
     "msg/MotionRef.msg"
     "msg/JointOwnershipCmd.msg"
@@ -44,6 +46,16 @@ rosidl_generate_interfaces(${PROJECT_NAME}
     "msg/UserCommand.msg"
     "msg/SystemLog.msg"
     "msg/TargetGo.msg"
+    "msg/LedBottom.msg"
+    "msg/LedBottomSide.msg"
+    "msg/LedBottomState.msg"
+    "msg/CameraFrame.msg"
+    "msg/CloudFrame.msg"
+    "msg/LidarImu.msg"
+    "msg/LidarFrame.msg"
+    "msg/ElevationMap.msg"
+    "msg/WallMap.msg"
+    "msg/StructBlob.msg"
     DEPENDENCIES
         builtin_interfaces
         geometry_msgs
@@ -52,10 +64,5 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 )
 
 ament_export_dependencies(rosidl_default_runtime)
-
-if(BUILD_TESTING)
-    find_package(ament_lint_auto REQUIRED)
-    ament_lint_auto_find_test_dependencies()
-endif()
 
 ament_package()
